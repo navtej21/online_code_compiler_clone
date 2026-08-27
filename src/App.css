@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background: #252526;
+  border-bottom: 1px solid #333;
+}
+
+.topbar h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-right: auto;
+}
+
+.topbar select {
+  background: #3c3c3c;
+  color: #d4d4d4;
+  border: 1px solid #555;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.topbar button {
+  background: #0e639c;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.topbar button:hover:not(:disabled) {
+  background: #1177bb;
+}
+
+.topbar button:disabled {
+  background: #444;
+  cursor: not-allowed;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.editor-pane {
+  flex: 1;
+  border-right: 1px solid #333;
+}
+
+.output-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+}
+
+.output-header {
+  padding: 10px 16px;
+  background: #252526;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #999;
+  border-bottom: 1px solid #333;
+}
+
+.output-body {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  font-family: 'Cascadia Code', 'Consolas', monospace;
+  font-size: 14px;
+}
+
+.status-line {
+  color: #4ec9b0;
+}
+
+.status-line.dim {
+  color: #666;
+}
+
+.stdout {
+  color: #d4d4d4;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.stderr {
+  color: #f14c4c;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin-top: 8px;
+}
+
+.exit-code {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.exit-code.success {
+  color: #4ec9b0;
+}
+
+.exit-code.failure {
+  color: #f14c4c;
+}
